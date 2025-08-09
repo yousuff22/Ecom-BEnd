@@ -11,6 +11,7 @@ import org.springframework.web.multipart.MultipartFile;
 
 import java.util.List;
 
+
 @RestController
 @CrossOrigin
 @RequestMapping("/api")
@@ -68,7 +69,7 @@ public class ProductController {
         try {
             product1 = productService.updateProduct(id, product, imageFile);
         } catch (Exception e) {
-            return new ResponseEntity<>("Failed to update", HttpStatus.BAD_REQUEST);
+            return new ResponseEntity<>("Failed to Update", HttpStatus.BAD_REQUEST);
         }
         if(product1 != null) {
             return new ResponseEntity<>("Updated", HttpStatus.OK);
