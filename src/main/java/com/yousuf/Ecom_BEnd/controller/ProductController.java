@@ -75,7 +75,7 @@ public class ProductController {
             return new ResponseEntity<>("Updated", HttpStatus.OK);
         }
         else {
-            return new ResponseEntity<>("Failed to update", HttpStatus.BAD_REQUEST);
+            return new ResponseEntity<>("Failed to Update", HttpStatus.BAD_REQUEST);
         }
     }
 
